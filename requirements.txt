@@ -1,0 +1,7 @@
+python-telegram-bot==21.0.1
+yookassa
+requests
+qrcode
+Pillow
+apscheduler
+marzban-api
